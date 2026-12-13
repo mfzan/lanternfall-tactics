@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LANTERNFALL TACTICS — hold the drowning isles</title>
+<meta name="description" content="Turn-based tactics on flooding isles: 5 maps, 6 lantern-keepers, 8 tide-beasts, 12 rites, rising flood, relic shop, 2 bosses.">
+<style>
+  html, body { margin: 0; padding: 0; background: #101736; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  canvas { width: min(100vw, 177.78vh); height: auto; display: block; cursor: pointer;
+           box-shadow: 0 12px 60px rgba(0,0,0,.6); border-radius: 6px; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<script src="src/data.js"></script>
+<script src="src/engine.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/render.js"></script>
+<script src="src/screens.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
