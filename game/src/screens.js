@@ -195,7 +195,7 @@ LF.drawBattle = function (c, G, t) {
       const range = LF.moveRange(G, G.sel);
       for (const k in range.cost) {
         const [x, y] = k.split(',').map(Number);
-        if (!LF.unitAt(G, x, y)) LF.highlight(c, x, y, 'rgba(80,160,255,.38)', 'rgba(160,210,255,.8)');
+        if (!LF.unitAt(G, x, y)) LF.highlight(c, x, y, 'rgba(70,150,255,.52)', 'rgba(190,225,255,.95)');
       }
       if (G.hover && range.cost[LF.key(G.hover.x, G.hover.y)] !== undefined) {
         LF.pathTo(range, G.hover.x, G.hover.y).forEach(p =>

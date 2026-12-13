@@ -141,8 +141,11 @@ LF.drawUnit = function (c, G, u, t) {
         c.closePath(); c.fill();
       }
     }
-    if (u.boss) { // crown of reef / stolen lanterns
-      LF.txt(c, u.glyph, px, py - R - 10 + bob, 26, '#ffe28a', 'center', 900);
+    if (u.boss) { // crown of reef / stolen lanterns, plus a dread aura
+      c.strokeStyle = 'rgba(255,210,110,' + (0.5 + Math.sin(t / 300) * 0.25) + ')';
+      c.lineWidth = 2.5; c.setLineDash([7, 6]);
+      c.beginPath(); c.ellipse(px, py + R - 2, R + 7, 11, 0, 0, 7); c.stroke(); c.setLineDash([]);
+      LF.txt(c, u.glyph, px + R + 4, py - R + 2 + bob, 24, '#ffe28a', 'center', 900);
     }
     // glowing eyes
     c.fillStyle = '#ffe28a';
